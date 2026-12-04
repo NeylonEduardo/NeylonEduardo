@@ -1,63 +1,37 @@
-# Hi, I'm Neylon Eduardo 👋
+# Neylon Eduardo 👋
 
-Computer Science student focused on Java and backend development.
+**Computer Science student | Java & Spring Boot | Backend development**
 
-I am building REST APIs with Spring Boot while strengthening my knowledge of object-oriented programming, SQL, automated testing and software development fundamentals.
+I'm a Computer Science undergraduate based in Minas Gerais, Brazil, seeking an **internship in software development**. I build REST APIs with Java and Spring Boot, focusing on relational data, business rules, automated tests, and code organization.
 
-## About me
+I also have professional experience developing and maintaining web interfaces and digital solutions.
 
-- 🎓 Computer Science undergraduate
-- ☕ Focused on Java and Spring Boot
-- 🗄️ Learning backend development with relational databases
-- 🐳 Using Docker to configure local development environments
-- 🧪 Practicing automated testing and continuous integration
-- 📍 Based in Minas Gerais, Brazil
-- 💼 Looking for my first opportunity in software development
+## Featured backend projects
 
-## Technologies
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| **[Finance Tracker API](https://github.com/NeylonEduardo/finance-tracker-api)** | Accounts, categories and transactions; relational modeling, validation of business rules, pagination, and automated API tests | Java, Spring Boot, Spring Data JPA, MySQL, Docker Compose, JUnit, MockMvc |
+| **[Restaurant API](https://github.com/NeylonEduardo/restaurant-api-spring-boot)** | Food management with categories, filtering, validation, integration tests, and continuous integration | Java, Spring Boot, JPA, MySQL, H2, Docker, GitHub Actions |
+| [Task Manager API](https://github.com/NeylonEduardo/task-manager-api) | Task CRUD, validation, automated tests, and API documentation; developed during the Itaú/DIO bootcamp | Spring Boot, JUnit, Mockito, Spring REST Docs |
+| [AI Budgeting API](https://github.com/NeylonEduardo/ai-budgeting-api) | Guided learning project integrating audio transcription, an AI model, and expense registration | Spring AI, Spring Boot, MySQL, Groq API |
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+## Technologies I work with
 
-## Featured projects
+**Backend:** Java · Spring Boot · REST APIs · Spring Data JPA · Hibernate  
+**Database & infrastructure:** SQL · MySQL · Docker · Docker Compose · Gradle  
+**Testing & tools:** JUnit · Mockito · MockMvc · Git · GitHub Actions  
+**Web experience:** HTML · CSS · JavaScript · GSAP · Three.js
 
-### [Finance Tracker API](https://github.com/NeylonEduardo/finance-tracker-api)
+## What I'm currently developing
 
-REST API for managing accounts, categories, and financial transactions.
-
-- Spring Data JPA and MySQL
-- Docker Compose and environment-based configuration
-- Account/category/transaction relationships with foreign keys
-- Business validation for income and expense categories
-- Pagination and ordering
-- DTOs, centralized exception handling, and automated API tests
-
-### [Restaurant API](https://github.com/NeylonEduardo/restaurant-api-spring-boot)
-
-REST API for restaurant food management.
-
-- Spring Data JPA, MySQL, and Docker
-- Food-category relationship with a foreign key
-- DTOs, validation, and custom exception handling
-- Integration tests with JUnit, MockMvc, and H2
-- Continuous integration with GitHub Actions
-
-## Currently learning
-
-- Java and object-oriented programming
-- Spring Boot and Spring Data JPA
-- SQL and relational database fundamentals
-- Automated testing
+- Relational data modeling and persistence
+- Business validation and clean API boundaries
+- Unit and integration tests
 - Data structures and algorithms
 
-## Contact
+## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Neylon_Eduardo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neylon-eduardo/)
+- [LinkedIn](https://www.linkedin.com/in/neylon-eduardo/)
+- [Explore my repositories](https://github.com/NeylonEduardo?tab=repositories)
 
----
-
-Consistent progress, one project at a time.
+*Building and learning one project at a time.*
